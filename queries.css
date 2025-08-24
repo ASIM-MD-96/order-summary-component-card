@@ -1,0 +1,120 @@
+/* ************************************* */
+/* 1440px desktop = 90em */
+/* ************************************ */
+
+@media (max-width: 90em) {
+     
+    .container {
+        width: 32vw;
+
+        top: 10rem;
+        left: 49.5rem;
+    }
+
+
+    h1 {
+        font-size: 2.8rem;
+    }
+
+    .info {
+        font-size: 1.6rem;
+        margin-top: 1.6rem;
+    }
+
+    .plan {
+        width: 35.4rem;
+        height: 9.8rem;
+
+        padding: 2.5rem 2.4rem;
+        margin-top: 2rem;
+    }
+
+    .plan-info {
+        font-size: 1.6rem;
+        margin-left: -5.5rem;
+    }
+
+    .change {
+        font-size: 1.4rem;
+    }
+
+    button {
+        width: 35.4rem;
+        height: 5rem;
+        font-size: 1.5rem;
+
+        margin-top: 3rem;
+    }
+
+    .cancel {
+        font-size: 1.5rem;
+
+        margin-top: 3rem;
+    }
+}
+
+/* ************************* */
+/* mobile-version 384px */
+/* ************************* */
+
+@media (max-width: 24em) {
+    .container {
+        width: 87.5vw;
+        height: auto;
+
+        top: 7rem;
+        left: 2.4rem;
+    }
+
+    .content {
+        padding: 3rem;
+    }
+
+    .pattern--img {
+        visibility: hidden;
+    }
+
+    .mobile--pattern {
+        background-image: url("images/pattern-background-mobile.svg");
+        background-size: cover;
+        height: 20rem;
+    }
+
+    .h1 {
+        font-size: 2.2rem;
+    }
+
+    .info {
+        font-size: 1.5rem;
+        margin-top: 1.6rem;
+    }
+
+    .plan {
+        width: 27.9rem;
+        height: 8.1rem;
+        padding: 1.6rem;
+
+        margin-top: 4rem;
+    }
+
+    .plan-info {
+        font-size: 1.4rem;
+        margin-left: -3rem;
+    }
+
+    .change {
+        font-size: 1.3rem;
+    }
+
+    button {
+        width: 27.5rem;
+
+        margin-top: 4rem;
+    }
+
+    .cancel {
+        font-size: 1.5rem;
+
+        margin-top: 3rem;
+    }
+}
